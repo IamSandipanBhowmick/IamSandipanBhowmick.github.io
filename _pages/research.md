@@ -6,16 +6,18 @@ author_profile: true
 
 ## Research Overview
 
-My research focuses on brain-inspired and neuromorphic computation from both applied and theoretical perspectives.
+My research primarily focuses on computational learning theory and computability theory, with a particular interest in the theoretical foundations of brain-inspired neural networks and neuromorphic computation.
 
-### Spiking Neural Networks for Medical Image Classification
+### Computational Learning Theory
 
-I study lightweight spiking neural network architectures for medical image classification, especially brain tumor MRI classification and skin lesion analysis. My work emphasizes not only classification accuracy but also spike-rate behavior, timestep effects, membrane potential reset mechanisms, and energy-aware evaluation.
+I study the representational power, learnability, and generalization properties of spiking neural networks. My current research investigates sample complexity and generalization bounds using tools such as VC dimension, covering numbers, and Rademacher complexity.
 
-### Neuromorphic Computing
+### Spiking Neural Networks
 
-I am interested in neuromorphic computing as an alternative computational paradigm inspired by biological neural systems. My current work investigates how spiking activity, reset dynamics, and temporal simulation influence computational cost and deployability.
+I investigate spiking neurons and neural networks from both mathematical and empirical perspectives. My work explores how neuronal dynamics, temporal processing, and spike-based communication influence representation, learning, and computational efficiency. My applied research also includes lightweight spiking neural networks for medical image classification.
 
 ### Computability and Complexity Theory
 
-My theoretical interests include computability theory, computational complexity theory, and their possible extensions to neuromorphic computation. I am particularly interested in abstract neuromorphic models, energy-bounded computation, decidability, and complexity classes for spike-based systems.
+I am interested in the fundamental capabilities and limitations of computational models, particularly in neuromorphic computation. My research interests include abstract models of computation, Turing universality, decidability, axiomatic complexity measures, and resource-bounded computation.
+
+
